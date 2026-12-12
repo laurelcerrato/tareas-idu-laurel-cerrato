@@ -1,0 +1,204 @@
+:root {
+    --rosa-fondo: #fff4f8;
+    --rosa-suave: #ffe0ec;
+    --rosa-medio: #f9a8c9;
+    --rosa-fuerte: #c72a68;
+    --rosa-oscuro: #a3215a;
+    --ciruela: #3b1228;
+}
+
+body {
+    background: var(--rosa-fondo);
+    color: var(--ciruela);
+    font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+h1,
+h2 {
+    font-family: "Fraunces", Georgia, "Times New Roman", serif;
+    font-weight: 700;
+}
+
+:focus-visible {
+    outline: 3px solid var(--rosa-oscuro);
+    outline-offset: 2px;
+}
+
+
+.encabezado {
+    background: var(--rosa-oscuro);
+    color: #fff;
+}
+
+.subtitulo {
+    color: var(--rosa-suave);
+    font-size: 0.95rem;
+}
+
+
+.placeholder-video {
+    background: var(--rosa-suave);
+    border: 2px dashed var(--rosa-medio);
+    border-radius: 1rem;
+    color: var(--rosa-oscuro);
+}
+
+#contenedorVideo {
+    border-radius: 1rem;
+    overflow: hidden;
+    border: 3px solid var(--rosa-medio);
+    background: var(--ciruela);
+}
+
+.ayuda {
+    color: var(--rosa-oscuro);
+}
+
+
+.panel {
+    background: #fff;
+    border: 2px solid var(--rosa-medio);
+    border-radius: 1rem;
+}
+
+.contador {
+    background: var(--rosa-suave);
+    color: var(--rosa-oscuro);
+    font-family: "DM Sans", sans-serif;
+}
+
+.etiqueta {
+    color: var(--rosa-oscuro);
+}
+
+
+.btn-rosa {
+    background: var(--rosa-fuerte);
+    border: 2px solid var(--rosa-fuerte);
+    color: #fff;
+    font-weight: 700;
+}
+
+.btn-rosa:hover,
+.btn-rosa:focus-visible {
+    background: var(--rosa-oscuro);
+    border-color: var(--rosa-oscuro);
+    color: #fff;
+}
+
+.btn-contorno {
+    background: transparent;
+    border: 2px solid var(--rosa-fuerte);
+    color: var(--rosa-oscuro);
+    font-weight: 500;
+}
+
+.btn-contorno:hover,
+.btn-contorno:focus-visible {
+    background: var(--rosa-suave);
+    border-color: var(--rosa-oscuro);
+    color: var(--rosa-oscuro);
+}
+
+.btn-rosa.escuchando {
+    background: var(--ciruela);
+    border-color: var(--ciruela);
+    animation: pulso 1.6s ease-out infinite;
+}
+
+@keyframes pulso {
+    0% {
+        box-shadow: 0 0 0 0 rgba(199, 42, 104, 0.55);
+    }
+
+    100% {
+        box-shadow: 0 0 0 14px rgba(199, 42, 104, 0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn-rosa.escuchando {
+        animation: none;
+    }
+}
+
+
+.estado {
+    font-weight: 500;
+}
+
+.estado-off {
+    background: var(--rosa-suave);
+    color: var(--rosa-oscuro);
+}
+
+.estado-on {
+    background: var(--rosa-fuerte);
+    color: #fff;
+}
+
+
+.interino {
+    min-height: 2.75rem;
+    padding: 0.5rem 0.75rem;
+    background: var(--rosa-fondo);
+    border: 1px dashed var(--rosa-medio);
+    border-radius: 0.5rem;
+    color: var(--rosa-oscuro);
+    font-style: italic;
+}
+
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--rosa-fuerte);
+    box-shadow: 0 0 0 0.2rem rgba(199, 42, 104, 0.25);
+}
+
+
+.notas-scroll {
+    max-height: 340px;
+    overflow-y: auto;
+    border-top: 1px solid var(--rosa-suave);
+    border-bottom: 1px solid var(--rosa-suave);
+}
+
+.vacio {
+    padding: 1rem 0.25rem;
+    color: var(--rosa-oscuro);
+}
+
+.nota {
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+    background: transparent;
+    border-color: var(--rosa-suave);
+    padding-left: 0.25rem;
+    padding-right: 0.25rem;
+}
+
+.tiempo {
+    background: var(--rosa-suave);
+    color: var(--rosa-oscuro);
+    border: 0;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.tiempo:hover {
+    background: var(--rosa-medio);
+    color: var(--ciruela);
+}
+
+.nota-texto {
+    flex: 1;
+    margin: 0;
+    padding: 0.15rem 0.25rem;
+    border-radius: 0.25rem;
+    overflow-wrap: anywhere;
+}
+
+.nota-texto:hover {
+    background: var(--rosa-fondo);
+}
