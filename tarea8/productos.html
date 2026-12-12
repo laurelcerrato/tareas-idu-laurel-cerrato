@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,61 +9,18 @@
     </title>
     <link href="./output.css" rel="stylesheet">
 </head>
+
 <body>
     <section class="grid grid-cols-1 gap-4 bg-gray-300 p-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
-        <article
-            class="flex flex-col items-center rounded bg-white p-4 shadow-md">
-            <img src="imgs/buffalo.webp" alt="Pizza Buffalo"
-                class="mb-2 h-32 w-full bg-white object-contain" />
-            <h2 class="text-center text-xl font-mono text-red-600">PIZZA BUFFALO</h2>
-            <p class="text-center">Mayonesa real en frasco, cremosa y de sabor clásico.</p>
-            <p class="font-mono">DESDE:  <span class="text-red-600">LPS 139.00</span></p>
-    
-            <fieldset class="mt-auto flex items-center gap-1 pt-3">
-                <legend class="sr-only">Cantidad</legend>
-                <button type="button" aria-label="Disminuir cantidad" class="px-2 text-xl">‹</button>
-                <label for="quantity-1" class="sr-only">Cantidad</label>
-                <input type="number" id="quantity-1" name="quantity-1" min="1" value="1"
-                    class="w-16 rounded-lg border p-2 text-center" />
-                <button type="button" aria-label="Aumentar cantidad" class="px-2 text-xl">›</button>
-            </fieldset>
-    
-            <button type="button" aria-label="Agregar al carrito" class="mt-2 rounded bg-blue-500 px-4 py-2">
-                <img src="imgs/shopping-cart-white-icon.svg" alt="" class="h-5 w-5">
-            </button>
-        </article>
-    
-        <article
-            class="flex flex-col items-center rounded bg-white p-4 shadow-md">
-            <img src="imgs/CANADIENSE.webp" alt="Mayonesa Hellmann's Clásica 380g"
-                class="mb-2 h-32 w-full bg-white object-contain" />
-            <h2 class="text-center text-xl font-mono text-red-600">Mayonesa Hellmann's Clásica 380g</h2>
-            <p class="text-center ">Mayonesa clásica en bolsa práctica.</p>
-            <p class="font-mono">DESDE:  <span class="text-red-600">LPS 139.00</span>
-    
-            <fieldset class="mt-auto flex items-center gap-1 pt-3">
-                <legend class="sr-only">Cantidad</legend>
-                <button type="button" aria-label="Disminuir cantidad" class="px-2 text-xl">‹</button>
-                <label for="quantity-2" class="sr-only">Cantidad</label>
-                <input type="number" id="quantity-2" name="quantity-2" min="1" value="1"
-                    class="w-16 rounded-lg border p-2 text-center" />
-                <button type="button" aria-label="Aumentar cantidad" class="px-2 text-xl">›</button>
-            </fieldset>
-    
-            <button type="button" aria-label="Agregar al carrito" class="mt-2 rounded bg-blue-500 px-4 py-2">
-                <img src="imgs/shopping-cart-white-icon.svg" alt="" class="h-5 w-5">
-            </button>
-        </article>
-    
         <article class="flex flex-col rounded-lg bg-white p-4 shadow-md">
-            <img src="imgs/cheese.webp" alt="Pizza Cheese Lovers" class="mb-3 h-48 w-full rounded object-cover" />
-        
-            <h2 class="text-center text-xl font-bold uppercase text-red-600">Cheese Lovers</h2>
-            <p class="mt-2 text-sm">Pizza con abundante queso mozzarella a la orilla.</p>
-        
+            <img src="imgs/buffalo.webp" alt="Pizza Buffalo" class="mb-3 h-48 w-full rounded object-cover" />
+
+            <h2 class="text-center font-mono text-xl font-bold uppercase text-red-600">Pizza Buffalo</h2>
+            <p class="mt-2 text-sm">Pizza con salsa buffalo y abundante queso mozzarella.</p>
+
             <div class="mt-auto border-t border-gray-200 pt-3">
-                <p class="font-bold">DESDE: <span class="text-red-600">LPS. 139.00</span></p>
-        
+                <p class="font-mono font-bold">DESDE: <span class="text-red-600">LPS 139.00</span></p>
+
                 <div class="mt-2 flex flex-wrap items-center justify-between gap-2">
                     <fieldset class="flex items-center gap-2">
                         <legend class="sr-only">Cantidad</legend>
@@ -75,7 +33,7 @@
                         <button type="button" aria-label="Aumentar cantidad"
                             class="flex h-6 w-6 items-center justify-center rounded-full bg-gray-500 text-white">+</button>
                     </fieldset>
-        
+
                     <button type="button" aria-label="Ordenar"
                         class="rounded bg-lime-600 px-4 py-2 text-sm font-bold text-white hover:bg-lime-700">
                         ORDENAR
@@ -83,115 +41,217 @@
                 </div>
             </div>
         </article>
-    
-        <article
-            class="flex flex-col items-center rounded bg-white p-4 shadow-md">
-            <img src="imgs/FULLEXTRAS.webp" alt="Mayonesa Fans Real"
-                class="mb-2 h-32 w-full bg-white object-contain" />
-            <h2 class="text-center text-xl font-mono text-red-600">Mayonesa Fans Real</h2>
-            <p class="text-center ">Mayonesa en frasco de uso familiar.</p>
-            <p class="font-mono">DESDE:  <span class="text-red-600">LPS 139.00</span></p>
-    
-            <fieldset class="mt-auto flex items-center gap-1 pt-3">
-                <legend class="sr-only">Cantidad</legend>
-                <button type="button" aria-label="Disminuir cantidad" class="px-2 text-xl">‹</button>
-                <label for="quantity-4" class="sr-only">Cantidad</label>
-                <input type="number" id="quantity-4" name="quantity-4" min="1" value="1"
-                    class="w-16 rounded-lg border p-2 text-center" />
-                <button type="button" aria-label="Aumentar cantidad" class="px-2 text-xl">›</button>
-            </fieldset>
-    
-            <button type="button" aria-label="Agregar al carrito" class="mt-2 rounded bg-blue-500 px-4 py-2">
-                <img src="imgs/shopping-cart-white-icon.svg" alt="" class="h-5 w-5">
-            </button>
+
+        <article class="flex flex-col rounded-lg bg-white p-4 shadow-md">
+            <img src="imgs/CANADIENSE.webp" alt="Pizza Canadiense" class="mb-3 h-48 w-full rounded object-cover" />
+
+            <h2 class="text-center font-mono text-xl font-bold uppercase text-red-600">Pizza Canadiense</h2>
+            <p class="mt-2 text-sm">Pizza con carnes variadas y queso mozzarella.</p>
+
+            <div class="mt-auto border-t border-gray-200 pt-3">
+                <p class="font-mono font-bold">DESDE: <span class="text-red-600">LPS 139.00</span></p>
+
+                <div class="mt-2 flex flex-wrap items-center justify-between gap-2">
+                    <fieldset class="flex items-center gap-2">
+                        <legend class="sr-only">Cantidad</legend>
+                        <span class="text-sm font-bold" aria-hidden="true">CANTIDAD:</span>
+                        <button type="button" aria-label="Disminuir cantidad"
+                            class="flex h-6 w-6 items-center justify-center rounded-full bg-gray-500 text-white">−</button>
+                        <label for="quantity-2" class="sr-only">Cantidad</label>
+                        <input type="number" id="quantity-2" name="quantity-2" min="1" value="1"
+                            class="w-8 text-center [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none" />
+                        <button type="button" aria-label="Aumentar cantidad"
+                            class="flex h-6 w-6 items-center justify-center rounded-full bg-gray-500 text-white">+</button>
+                    </fieldset>
+
+                    <button type="button" aria-label="Ordenar"
+                        class="rounded bg-lime-600 px-4 py-2 text-sm font-bold text-white hover:bg-lime-700">
+                        ORDENAR
+                    </button>
+                </div>
+            </div>
         </article>
-    
-        <article
-            class="flex flex-col items-center rounded bg-white p-4 shadow-md">
-            <img src="imgs/PANPIZ.webp" alt="Mayonesa Great Value 887ml"
-                class="mb-2 h-32 w-full bg-white object-contain" />
-            <h2 class="text-center text-xl font-mono text-red-600">Mayonesa Great Value 887ml</h2>
-            <p class="text-center ">Mayonesa en frasco grande, rinde para toda la familia.</p>
-            <p class="font-mono">DESDE:  <span class="text-red-600">LPS 139.00</span></p>
-    
-            <fieldset class="mt-auto flex items-center gap-1 pt-3">
-                <legend class="sr-only">Cantidad</legend>
-                <button type="button" aria-label="Disminuir cantidad" class="px-2 text-xl">‹</button>
-                <label for="quantity-5" class="sr-only">Cantidad</label>
-                <input type="number" id="quantity-5" name="quantity-5" min="1" value="1"
-                    class="w-16 rounded-lg border p-2 text-center" />
-                <button type="button" aria-label="Aumentar cantidad" class="px-2 text-xl">›</button>
-            </fieldset>
-    
-            <button type="button" aria-label="Agregar al carrito" class="mt-2 rounded bg-blue-500 px-4 py-2">
-                <img src="imgs/shopping-cart-white-icon.svg" alt="" class="h-5 w-5">
-            </button>
+
+        <article class="flex flex-col rounded-lg bg-white p-4 shadow-md">
+            <img src="imgs/cheese.webp" alt="Pizza Cheese Lovers" class="mb-3 h-48 w-full rounded object-cover" />
+
+            <h2 class="text-center font-mono text-xl font-bold uppercase text-red-600">Cheese Lovers</h2>
+            <p class="mt-2 text-sm">Pizza con abundante queso mozzarella a la orilla.</p>
+
+            <div class="mt-auto border-t border-gray-200 pt-3">
+                <p class="font-mono font-bold">DESDE: <span class="text-red-600">LPS. 139.00</span></p>
+
+                <div class="mt-2 flex flex-wrap items-center justify-between gap-2">
+                    <fieldset class="flex items-center gap-2">
+                        <legend class="sr-only">Cantidad</legend>
+                        <span class="text-sm font-bold" aria-hidden="true">CANTIDAD:</span>
+                        <button type="button" aria-label="Disminuir cantidad"
+                            class="flex h-6 w-6 items-center justify-center rounded-full bg-gray-500 text-white">−</button>
+                        <label for="quantity-3" class="sr-only">Cantidad</label>
+                        <input type="number" id="quantity-3" name="quantity-3" min="1" value="1"
+                            class="w-8 text-center [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none" />
+                        <button type="button" aria-label="Aumentar cantidad"
+                            class="flex h-6 w-6 items-center justify-center rounded-full bg-gray-500 text-white">+</button>
+                    </fieldset>
+
+                    <button type="button" aria-label="Ordenar"
+                        class="rounded bg-lime-600 px-4 py-2 text-sm font-bold text-white hover:bg-lime-700">
+                        ORDENAR
+                    </button>
+                </div>
+            </div>
         </article>
-    
-        <article
-            class="flex flex-col items-center rounded bg-white p-4 shadow-md">
-            <img src="imgs/pizzalovers.webp" alt="Mayonesa McCormick Clásica 800g"
-                class="mb-2 h-32 w-full bg-white object-contain" />
-            <h2 class="text-center text-xl font-mono text-red-600">Mayonesa McCormick Clásica 800g</h2>
-            <p class="text-center ">Mayonesa clásica en bolsa de 800g.</p>
-            <p class="font-mono">DESDE:  <span class="text-red-600">LPS 139.00</span></p>
-    
-            <fieldset class="mt-auto flex items-center gap-1 pt-3">
-                <legend class="sr-only">Cantidad</legend>
-                <button type="button" aria-label="Disminuir cantidad" class="px-2 text-xl">‹</button>
-                <label for="quantity-6" class="sr-only">Cantidad</label>
-                <input type="number" id="quantity-6" name="quantity-6" min="1" value="1"
-                    class="w-16 rounded-lg border p-2 text-center" />
-                <button type="button" aria-label="Aumentar cantidad" class="px-2 text-xl">›</button>
-            </fieldset>
-    
-            <button type="button" aria-label="Agregar al carrito" class="mt-2 rounded bg-blue-500 px-4 py-2">
-                <img src="imgs/shopping-cart-white-icon.svg" alt="" class="h-5 w-5">
-            </button>
+
+        <article class="flex flex-col rounded-lg bg-white p-4 shadow-md">
+            <img src="imgs/FULLEXTRAS.webp" alt="Pizza Full Extras" class="mb-3 h-48 w-full rounded object-cover" />
+
+            <h2 class="text-center font-mono text-xl font-bold uppercase text-red-600">Pizza Full Extras</h2>
+            <p class="mt-2 text-sm">Pizza con jamón, champiñones y queso mozzarella.</p>
+
+            <div class="mt-auto border-t border-gray-200 pt-3">
+                <p class="font-mono font-bold">DESDE: <span class="text-red-600">LPS 139.00</span></p>
+
+                <div class="mt-2 flex flex-wrap items-center justify-between gap-2">
+                    <fieldset class="flex items-center gap-2">
+                        <legend class="sr-only">Cantidad</legend>
+                        <span class="text-sm font-bold" aria-hidden="true">CANTIDAD:</span>
+                        <button type="button" aria-label="Disminuir cantidad"
+                            class="flex h-6 w-6 items-center justify-center rounded-full bg-gray-500 text-white">−</button>
+                        <label for="quantity-4" class="sr-only">Cantidad</label>
+                        <input type="number" id="quantity-4" name="quantity-4" min="1" value="1"
+                            class="w-8 text-center [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none" />
+                        <button type="button" aria-label="Aumentar cantidad"
+                            class="flex h-6 w-6 items-center justify-center rounded-full bg-gray-500 text-white">+</button>
+                    </fieldset>
+
+                    <button type="button" aria-label="Ordenar"
+                        class="rounded bg-lime-600 px-4 py-2 text-sm font-bold text-white hover:bg-lime-700">
+                        ORDENAR
+                    </button>
+                </div>
+            </div>
         </article>
-    
-        <article
-            class="flex flex-col items-center rounded bg-white p-4 shadow-md">
-            <img src="imgs/PPERSON.webp" alt="Mayonesa Regia" class="mb-2 h-32 w-full bg-white object-contain" />
-            <h2 class="text-center text-xl font-mono text-red-600">Mayonesa Regia</h2>
-            <p class="text-center ">Mayonesa cremosa en frasco, perfecta para ensaladas.</p>
-            <p class="font-mono">DESDE:  <span class="text-red-600">LPS 139.00</span></p>
-    
-            <fieldset class="mt-auto flex items-center gap-1 pt-3">
-                <legend class="sr-only">Cantidad</legend>
-                <button type="button" aria-label="Disminuir cantidad" class="px-2 text-xl">‹</button>
-                <label for="quantity-7" class="sr-only">Cantidad</label>
-                <input type="number" id="quantity-7" name="quantity-7" min="1" value="1"
-                    class="w-16 rounded-lg border p-2 text-center" />
-                <button type="button" aria-label="Aumentar cantidad" class="px-2 text-xl">›</button>
-            </fieldset>
-    
-            <button type="button" aria-label="Agregar al carrito" class="mt-2 rounded bg-blue-500 px-4 py-2">
-                <img src="imgs/shopping-cart-white-icon.svg" alt="" class="h-5 w-5">
-            </button>
+
+        <article class="flex flex-col rounded-lg bg-white p-4 shadow-md">
+            <img src="imgs/PANPIZ.webp" alt="Pan Pizza" class="mb-3 h-48 w-full rounded object-cover" />
+
+            <h2 class="text-center font-mono text-xl font-bold uppercase text-red-600">Pan Pizza</h2>
+            <p class="mt-2 text-sm">Pizza de masa gruesa estilo pan con pepperoni y queso mozzarella.</p>
+
+            <div class="mt-auto border-t border-gray-200 pt-3">
+                <p class="font-mono font-bold">DESDE: <span class="text-red-600">LPS 139.00</span></p>
+
+                <div class="mt-2 flex flex-wrap items-center justify-between gap-2">
+                    <fieldset class="flex items-center gap-2">
+                        <legend class="sr-only">Cantidad</legend>
+                        <span class="text-sm font-bold" aria-hidden="true">CANTIDAD:</span>
+                        <button type="button" aria-label="Disminuir cantidad"
+                            class="flex h-6 w-6 items-center justify-center rounded-full bg-gray-500 text-white">−</button>
+                        <label for="quantity-5" class="sr-only">Cantidad</label>
+                        <input type="number" id="quantity-5" name="quantity-5" min="1" value="1"
+                            class="w-8 text-center [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none" />
+                        <button type="button" aria-label="Aumentar cantidad"
+                            class="flex h-6 w-6 items-center justify-center rounded-full bg-gray-500 text-white">+</button>
+                    </fieldset>
+
+                    <button type="button" aria-label="Ordenar"
+                        class="rounded bg-lime-600 px-4 py-2 text-sm font-bold text-white hover:bg-lime-700">
+                        ORDENAR
+                    </button>
+                </div>
+            </div>
         </article>
-    
-        <article
-            class="flex flex-col items-center rounded bg-white p-4 shadow-md">
-            <img src="imgs/SUPREMA.webp" alt="Mayonesa Sabe Más 200g"
-                class="mb-2 h-32 w-full bg-white object-contain" />
-            <h2 class="text-center text-xl font-mono text-red-600">Mayonesa Sabe Más 200g</h2>
-            <p class="text-center ">Mayonesa en bolsa pequeña, económica y fácil de llevar.</p>
-            <p class="font-mono">DESDE:  <span class="text-red-600">LPS 139.00</span></p>
-    
-            <fieldset class="mt-auto flex items-center gap-1 pt-3">
-                <legend class="sr-only">Cantidad</legend>
-                <button type="button" aria-label="Disminuir cantidad" class="px-2 text-xl">‹</button>
-                <label for="quantity-8" class="sr-only">Cantidad</label>
-                <input type="number" id="quantity-8" name="quantity-8" min="1" value="1"
-                    class="w-16 rounded-lg border p-2 text-center" />
-                <button type="button" aria-label="Aumentar cantidad" class="px-2 text-xl">›</button>
-            </fieldset>
-    
-            <button type="button" aria-label="Agregar al carrito" class="mt-2 rounded bg-blue-500 px-4 py-2">
-                <img src="imgs/shopping-cart-white-icon.svg" alt="" class="h-5 w-5">
-            </button>
+
+        <article class="flex flex-col rounded-lg bg-white p-4 shadow-md">
+            <img src="imgs/pizzalovers.webp" alt="Pizza Lovers" class="mb-3 h-48 w-full rounded object-cover" />
+
+            <h2 class="text-center font-mono text-xl font-bold uppercase text-red-600">Pizza Lovers</h2>
+            <p class="mt-2 text-sm">Pizza con abundante pepperoni y queso mozzarella.</p>
+
+            <div class="mt-auto border-t border-gray-200 pt-3">
+                <p class="font-mono font-bold">DESDE: <span class="text-red-600">LPS 139.00</span></p>
+
+                <div class="mt-2 flex flex-wrap items-center justify-between gap-2">
+                    <fieldset class="flex items-center gap-2">
+                        <legend class="sr-only">Cantidad</legend>
+                        <span class="text-sm font-bold" aria-hidden="true">CANTIDAD:</span>
+                        <button type="button" aria-label="Disminuir cantidad"
+                            class="flex h-6 w-6 items-center justify-center rounded-full bg-gray-500 text-white">−</button>
+                        <label for="quantity-6" class="sr-only">Cantidad</label>
+                        <input type="number" id="quantity-6" name="quantity-6" min="1" value="1"
+                            class="w-8 text-center [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none" />
+                        <button type="button" aria-label="Aumentar cantidad"
+                            class="flex h-6 w-6 items-center justify-center rounded-full bg-gray-500 text-white">+</button>
+                    </fieldset>
+
+                    <button type="button" aria-label="Ordenar"
+                        class="rounded bg-lime-600 px-4 py-2 text-sm font-bold text-white hover:bg-lime-700">
+                        ORDENAR
+                    </button>
+                </div>
+            </div>
+        </article>
+
+        <article class="flex flex-col rounded-lg bg-white p-4 shadow-md">
+            <img src="imgs/PPERSON.webp" alt="Pizza Pepperoni" class="mb-3 h-48 w-full rounded object-cover" />
+
+            <h2 class="text-center font-mono text-xl font-bold uppercase text-red-600">Pizza Pepperoni</h2>
+            <p class="mt-2 text-sm">Pizza clásica de pepperoni con queso mozzarella.</p>
+
+            <div class="mt-auto border-t border-gray-200 pt-3">
+                <p class="font-mono font-bold">DESDE: <span class="text-red-600">LPS 139.00</span></p>
+
+                <div class="mt-2 flex flex-wrap items-center justify-between gap-2">
+                    <fieldset class="flex items-center gap-2">
+                        <legend class="sr-only">Cantidad</legend>
+                        <span class="text-sm font-bold" aria-hidden="true">CANTIDAD:</span>
+                        <button type="button" aria-label="Disminuir cantidad"
+                            class="flex h-6 w-6 items-center justify-center rounded-full bg-gray-500 text-white">−</button>
+                        <label for="quantity-7" class="sr-only">Cantidad</label>
+                        <input type="number" id="quantity-7" name="quantity-7" min="1" value="1"
+                            class="w-8 text-center [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none" />
+                        <button type="button" aria-label="Aumentar cantidad"
+                            class="flex h-6 w-6 items-center justify-center rounded-full bg-gray-500 text-white">+</button>
+                    </fieldset>
+
+                    <button type="button" aria-label="Ordenar"
+                        class="rounded bg-lime-600 px-4 py-2 text-sm font-bold text-white hover:bg-lime-700">
+                        ORDENAR
+                    </button>
+                </div>
+            </div>
+        </article>
+
+        <article class="flex flex-col rounded-lg bg-white p-4 shadow-md">
+            <img src="imgs/SUPREMA.webp" alt="Pizza Suprema" class="mb-3 h-48 w-full rounded object-cover" />
+
+            <h2 class="text-center font-mono text-xl font-bold uppercase text-red-600">Pizza Suprema</h2>
+            <p class="mt-2 text-sm">Pizza con pepperoni, jamón, vegetales y queso mozzarella.</p>
+
+            <div class="mt-auto border-t border-gray-200 pt-3">
+                <p class="font-mono font-bold">DESDE: <span class="text-red-600">LPS 139.00</span></p>
+
+                <div class="mt-2 flex flex-wrap items-center justify-between gap-2">
+                    <fieldset class="flex items-center gap-2">
+                        <legend class="sr-only">Cantidad</legend>
+                        <span class="text-sm font-bold" aria-hidden="true">CANTIDAD:</span>
+                        <button type="button" aria-label="Disminuir cantidad"
+                            class="flex h-6 w-6 items-center justify-center rounded-full bg-gray-500 text-white">−</button>
+                        <label for="quantity-8" class="sr-only">Cantidad</label>
+                        <input type="number" id="quantity-8" name="quantity-8" min="1" value="1"
+                            class="w-8 text-center [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none" />
+                        <button type="button" aria-label="Aumentar cantidad"
+                            class="flex h-6 w-6 items-center justify-center rounded-full bg-gray-500 text-white">+</button>
+                    </fieldset>
+
+                    <button type="button" aria-label="Ordenar"
+                        class="rounded bg-lime-600 px-4 py-2 text-sm font-bold text-white hover:bg-lime-700">
+                        ORDENAR
+                    </button>
+                </div>
+            </div>
         </article>
     </section>
 </body>
+
 </html>
