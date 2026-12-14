@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 430" width="400" height="430" role="img" aria-labelledby="ince-logo-dark-title">
+  <title id="ince-logo-dark-title">INCE - Construyendo confianza (Versión para fondos oscuros)</title>
+
+  <!-- Central Tower & Stepped Wings (Optimized for Dark Backgrounds) -->
+  <g id="building-mark">
+    <!-- Band 1: Cap (Luminous Brand Blue) -->
+    <path fill="#38A3F1" d="M 200 36 L 228 45 L 228 65 L 200 56 L 172 65 L 172 45 Z" />
+
+    <!-- Band 2: Upper Tower (Luminous Brand Blue) -->
+    <path fill="#38A3F1" d="M 200 63 L 228 72 L 228 92 L 200 83 L 172 92 L 172 72 Z" />
+
+    <!-- Band 3: Blue + Bright Gold Wings -->
+    <path fill="#38A3F1" d="M 200 90 L 228 99 L 228 119 L 200 110 L 172 119 L 172 99 Z" />
+    <path fill="#E2DF2B" d="M 132 112 L 172 99 L 172 119 L 132 132 Z" />
+    <path fill="#E2DF2B" d="M 228 99 L 268 112 L 268 132 L 228 119 Z" />
+
+    <!-- Band 4: Blue + Bright Gold Wings -->
+    <path fill="#38A3F1" d="M 200 117 L 228 126 L 228 146 L 200 137 L 172 146 L 172 126 Z" />
+    <path fill="#E2DF2B" d="M 132 139 L 172 126 L 172 146 L 132 159 Z" />
+    <path fill="#E2DF2B" d="M 228 126 L 268 139 L 268 159 L 228 146 Z" />
+
+    <!-- Band 5: Blue + Bright Gold + Silver-Slate Wings -->
+    <path fill="#38A3F1" d="M 200 144 L 228 153 L 228 173 L 200 164 L 172 173 L 172 153 Z" />
+    <path fill="#E2DF2B" d="M 132 166 L 172 153 L 172 173 L 132 186 Z" />
+    <path fill="#E2DF2B" d="M 228 153 L 268 166 L 268 186 L 228 173 Z" />
+    <path fill="#94A3B8" d="M 96 177 L 132 166 L 132 186 L 96 197 Z" />
+    <path fill="#94A3B8" d="M 268 166 L 304 177 L 304 197 L 268 186 Z" />
+
+    <!-- Band 6: Blue + Bright Gold + Silver-Slate Wings -->
+    <path fill="#38A3F1" d="M 200 171 L 228 180 L 228 200 L 200 191 L 172 200 L 172 180 Z" />
+    <path fill="#E2DF2B" d="M 132 193 L 172 180 L 172 200 L 132 213 Z" />
+    <path fill="#E2DF2B" d="M 228 180 L 268 193 L 268 213 L 228 200 Z" />
+    <path fill="#94A3B8" d="M 96 204 L 132 193 L 132 213 L 96 224 Z" />
+    <path fill="#94A3B8" d="M 268 193 L 304 204 L 304 224 L 268 213 Z" />
+
+    <!-- Band 7: Blue + Bright Gold + Silver-Slate Wings -->
+    <path fill="#38A3F1" d="M 200 198 L 228 207 L 228 227 L 200 218 L 172 227 L 172 207 Z" />
+    <path fill="#E2DF2B" d="M 132 220 L 172 207 L 172 227 L 132 240 Z" />
+    <path fill="#E2DF2B" d="M 228 207 L 268 220 L 268 240 L 228 227 Z" />
+    <path fill="#94A3B8" d="M 96 231 L 132 220 L 132 240 L 96 251 Z" />
+    <path fill="#94A3B8" d="M 268 220 L 304 231 L 304 251 L 268 240 Z" />
+
+    <!-- Band 8: Base Wedges + Sweeping Horizon Arch -->
+    <path fill="#E2DF2B" d="M 132 247 L 172 234 L 172 248 L 132 257 Z" />
+    <path fill="#E2DF2B" d="M 228 234 L 268 247 L 268 257 L 228 248 Z" />
+    <path fill="#94A3B8" d="M 96 258 L 132 247 L 132 257 L 96 266 Z" />
+    <path fill="#94A3B8" d="M 268 247 L 304 258 L 304 266 L 268 257 Z" />
+
+    <path fill="#38A3F1" d="M 200 225 L 228 234 L 228 247 Q 286 256 344 282 Q 272 267 200 267 Q 128 267 56 282 Q 114 256 172 247 L 172 234 Z" />
+  </g>
+
+  <!-- Wordmark & Tagline (Crisp White & Light Slate for Dark Backgrounds) -->
+  <g id="wordmark" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="200" y="346" font-size="68" font-weight="900" letter-spacing="6" fill="#FFFFFF">INCE</text>
+    <text x="200" y="388" font-size="21" font-weight="600" letter-spacing="0.8" fill="#CBD5E1">Construyendo confianza</text>
+  </g>
+</svg>
