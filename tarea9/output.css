@@ -10,6 +10,8 @@
       "Courier New", monospace;
     --color-red-400: oklch(70.4% 0.191 22.216);
     --color-red-600: oklch(57.7% 0.245 27.325);
+    --color-lime-400: oklch(84.1% 0.238 128.85);
+    --color-lime-500: oklch(76.8% 0.233 130.85);
     --color-lime-600: oklch(64.8% 0.2 131.684);
     --color-lime-700: oklch(53.2% 0.157 131.589);
     --color-gray-100: oklch(96.7% 0.003 264.542);
@@ -461,11 +463,17 @@
   .dark\:bg-gray-950:where(.dark, .dark *) {
     background-color: var(--color-gray-950);
   }
+  .dark\:bg-lime-500:where(.dark, .dark *) {
+    background-color: var(--color-lime-500);
+  }
   .dark\:text-gray-100:where(.dark, .dark *) {
     color: var(--color-gray-100);
   }
   .dark\:text-gray-300:where(.dark, .dark *) {
     color: var(--color-gray-300);
+  }
+  .dark\:text-gray-900:where(.dark, .dark *) {
+    color: var(--color-gray-900);
   }
   .dark\:text-red-400:where(.dark, .dark *) {
     color: var(--color-red-400);
@@ -473,6 +481,9 @@
   @media (hover: hover) {
     .dark\:hover\:bg-gray-600:where(.dark, .dark *):hover {
       background-color: var(--color-gray-600);
+    }
+    .dark\:hover\:bg-lime-400:where(.dark, .dark *):hover {
+      background-color: var(--color-lime-400);
     }
     .dark\:hover\:text-red-400:where(.dark, .dark *):hover {
       color: var(--color-red-400);
