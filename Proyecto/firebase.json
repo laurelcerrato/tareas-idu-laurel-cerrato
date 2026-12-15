@@ -1,0 +1,17 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "src/**",
+      "package.json",
+      "package-lock.json",
+      "tailwind.config.js"
+    ],
+    "redirects": [
+      { "source": "/", "destination": "/inicio.html", "type": 302 }
+    ]
+  }
+}
