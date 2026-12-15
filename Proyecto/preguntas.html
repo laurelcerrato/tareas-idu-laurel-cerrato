@@ -1,15 +1,258 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Preguntas Frecuentes INCE</title>
+    <title>Preguntas frecuentes | INCE | Ingeniería Cerrato</title>
+    <link rel="icon" href="multimedia/imagenes/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Barlow+Condensed:wght@700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/output.css">
+    <script>
+        if (localStorage.getItem('tema') === 'oscuro') document.documentElement.classList.add('dark');
+    </script>
 </head>
 
-<body>
+<body class="font-cuerpo bg-slate-100 text-slate-900 dark:bg-slate-900 dark:text-slate-100">
+    <a href="#contenido"
+        class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-white focus:p-3 focus:font-bold focus:text-ince-azul">
+        Saltar al contenido
+    </a>
 
+    <header class="bg-ince-azul text-white">
+        <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 p-4 lg:max-w-7xl lg:px-8">
+
+            <a href="inicio.html" class="flex items-center gap-2">
+                <img src="multimedia/imagenes/logo-darkmode.svg" alt="Logo de INCE" class="h-10">
+                <span class="text-sm font-bold sm:text-base">Ingeniería Cerrato S. de R.L.</span>
+            </a>
+
+            <div class="flex items-center gap-2 md:order-3">
+                <button id="tema-btn" type="button" aria-label="Cambiar entre modo claro y oscuro" aria-pressed="false"
+                    class="rounded-full bg-white/20 p-2 text-xl leading-none hover:bg-white/30 focus:outline-none focus:ring-2 focus:ring-ince-lima">
+                    <span class="dark:hidden" aria-hidden="true">🌙</span>
+                    <span class="hidden dark:inline" aria-hidden="true">☀️</span>
+                </button>
+
+                <button id="ham-btn" type="button" class="hamburger" aria-label="Abrir menú de navegación"
+                    aria-expanded="false" aria-controls="nav-bar"></button>
+            </div>
+
+            <nav id="nav-bar" class="navigation order-3 md:order-2" aria-label="Principal">
+                <ul class="flex flex-col gap-4 md:flex-row md:gap-6 text-center ">
+                    <li><a href="inicio.html#nosotros" class="hover:font-bold ">Nosotros</a></li>
+                    <li><a href="inicio.html#servicios" class="hover:font-bold">Servicios</a></li>
+                    <li><a href="cotiza.html" class="hover:font-bold">Cotiza</a></li>
+                    <li><a href="agenda.html" class="hover:font-bold">Agenda</a></li>
+                    <li><a href="preguntas.html" class="hover:font-bold" aria-current="page">Preguntas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido" class="mx-auto px-4 lg:grid lg:max-w-7xl lg:grid-cols-12 lg:gap-x-8 lg:px-8">
+
+        <section class="p-6 text-center lg:col-span-12 lg:px-0 lg:pb-8 lg:pt-14 lg:text-left">
+            <h1 class="mb-3 text-3xl font-bold text-ince-azul md:text-5xl lg:text-6xl dark:text-white">Preguntas
+                frecuentes</h1>
+            <p class="mx-auto mb-6 max-w-2xl text-lg lg:mx-0 lg:text-xl">Todo lo que necesitas saber para cotizar,
+                agendar
+                y alquilar con INCE.</p>
+            <div class="franja" aria-hidden="true"></div>
+        </section>
+
+        <!-- Buscador y preguntas -->
+        <section class="pb-12 lg:col-span-8" aria-labelledby="t-lista">
+            <h2 id="t-lista" class="sr-only">Lista de preguntas</h2>
+
+            <label for="buscar" class="etiqueta">Buscar una pregunta</label>
+            <input id="buscar" class="campo" type="search" placeholder="Por ejemplo: costo, cita, andamios"
+                autocomplete="off">
+
+            <div class="mt-4 flex flex-wrap gap-2" role="group" aria-label="Filtrar por tema">
+                <button type="button" class="chip" data-cat="todas" aria-pressed="true">Todas</button>
+                <button type="button" class="chip" data-cat="cotizaciones" aria-pressed="false">Cotizaciones</button>
+                <button type="button" class="chip" data-cat="citas" aria-pressed="false">Citas</button>
+                <button type="button" class="chip" data-cat="andamios" aria-pressed="false">Andamios</button>
+                <button type="button" class="chip" data-cat="general" aria-pressed="false">General</button>
+            </div>
+
+            <p id="contador" class="ayuda mb-4 mt-4" role="status"></p>
+
+            <div id="faqs" class="grid gap-3">
+
+                <details class="tarjeta faq" data-cat="cotizaciones">
+                    <summary>¿Cómo puedo solicitar una cotización?</summary>
+                    <p class="faq__resp">Entra a <a href="cotiza.html">Cotiza</a>, elige el servicio y el producto,
+                        indica la
+                        cantidad y el tiempo, y deja la ubicación de tu obra y tu contacto. Verás un costo estimado al
+                        momento y
+                        puedes seguir la conversación por WhatsApp.</p>
+                </details>
+
+                <details class="tarjeta faq" data-cat="cotizaciones">
+                    <summary>¿Cuánto tarda la cotización?</summary>
+                    <p class="faq__resp">El costo estimado aparece al instante. La confirmación final de INCE tarda
+                        entre
+                        24 y 48 horas hábiles, según la complejidad del proyecto.</p>
+                </details>
+
+                <details class="tarjeta faq" data-cat="cotizaciones">
+                    <summary>¿Cuánto cuesta cotizar o agendar una cita?</summary>
+                    <p class="faq__resp">Nada. Cotizar y agendar son gratis y no te comprometen a contratar.</p>
+                </details>
+
+                <details class="tarjeta faq" data-cat="cotizaciones">
+                    <summary>¿Puedo cotizar fuera del horario de oficina?</summary>
+                    <p class="faq__resp">Sí. Las cotizaciones están disponibles las 24 horas, todos los días, desde tu
+                        celular
+                        o computadora.</p>
+                </details>
+
+                <details class="tarjeta faq" data-cat="cotizaciones">
+                    <summary>¿Dónde veo el estado de mis solicitudes?</summary>
+                    <p class="faq__resp">En «Tus solicitudes», al final de la página <a
+                            href="cotiza.html#solicitudes">Cotiza</a>,
+                        y en «Tus citas», al final de <a href="agenda.html#citas">Agenda</a>. Ahí aparecen las que
+                        guardaste
+                        desde este dispositivo.</p>
+                </details>
+
+                <details class="tarjeta faq" data-cat="citas">
+                    <summary>¿Puedo agendar una cita presencial?</summary>
+                    <p class="faq__resp">Sí. En <a href="agenda.html">Agenda</a> eliges una fecha y hora disponibles, el
+                        motivo
+                        de la cita, tus datos de contacto y la ubicación del proyecto. Después nos ponemos en contacto
+                        contigo
+                        para reconfirmar.</p>
+                </details>
+
+                <details class="tarjeta faq" data-cat="citas">
+                    <summary>¿Para qué sirve una cita con el Ing. Cerrato?</summary>
+                    <p class="faq__resp">Para visitas técnicas, revisión del sitio de obra o negociación de contrato:
+                        proyectos
+                        que necesitan una evaluación más detallada que una cotización en línea.</p>
+                </details>
+
+                <details class="tarjeta faq" data-cat="citas">
+                    <summary>¿Puedo cancelar una cita?</summary>
+                    <p class="faq__resp">Sí. En «Tus citas», al final de <a href="agenda.html#citas">Agenda</a>, usa el
+                        botón
+                        «Cancelar cita». También puedes avisarnos por WhatsApp.</p>
+                </details>
+
+                <details class="tarjeta faq" data-cat="andamios">
+                    <summary>¿Qué es un andamio y de qué se compone?</summary>
+                    <p class="faq__resp">Es una torre auxiliar de acceso para que los obreros trabajen en altura. Se
+                        compone de
+                        marco, cruceta, plataforma y ruedas.</p>
+                </details>
+
+                <details class="tarjeta faq" data-cat="andamios">
+                    <summary>¿Qué tipos de andamios alquilan?</summary>
+                    <p class="faq__resp">Fabricamos y alquilamos andamios plegables, prefabricados, multidireccionales,
+                        tubulares y tipo escalera.</p>
+                </details>
+
+                <details class="tarjeta faq" data-cat="general">
+                    <summary>¿Qué servicios ofrece INCE?</summary>
+                    <p class="faq__resp">Construcción (obra civil y consultoría), alquiler de andamios, bienes y raíces,
+                        cercos y muros, fundamentos y cimentación, planos, porches y áreas techadas, e instalación de
+                        tuberías.
+                        Mira todo en <a href="inicio.html#servicios">Servicios</a>.</p>
+                </details>
+
+                <details class="tarjeta faq" data-cat="general">
+                    <summary>¿En qué zonas trabajan?</summary>
+                    <p class="faq__resp">Desde cualquier punto de San Pedro Sula, y también en otras ciudades donde
+                        opera la
+                        empresa. Indica la ubicación de tu obra al cotizar.</p>
+                </details>
+
+                <details class="tarjeta faq" data-cat="general">
+                    <summary>¿Cómo contacto a INCE directamente?</summary>
+                    <p class="faq__resp">Por <a href="https://wa.me/50433514693" target="_blank"
+                            rel="noopener noreferrer">WhatsApp</a>,
+                        o en nuestras redes de Facebook y TikTok, que encuentras al pie de la página.</p>
+                </details>
+            </div>
+
+            <p id="sin-resultados" class="tarjeta mt-3" hidden>No encontramos preguntas con esa búsqueda. Prueba con
+                otra
+                palabra o escríbenos por WhatsApp.</p>
+        </section>
+
+        <!-- Ayuda extra -->
+        <aside class="pb-12 lg:col-span-4 lg:self-start lg:sticky lg:top-6" aria-labelledby="t-ayuda">
+            <div class="tarjeta">
+                <h2 id="t-ayuda" class="tarjeta__titulo">¿No encontraste tu respuesta?</h2>
+                <p class="mb-5">Escríbenos y te ayudamos con tu proyecto, o pasa directo a cotizar.</p>
+                <div class="flex flex-col gap-3">
+                    <a href="https://wa.me/50433514693" target="_blank" rel="noopener noreferrer"
+                        class="boton hover:bg-ince-limahover"><span aria-hidden="true">💬</span> Escribir por
+                        WhatsApp</a>
+                    <a href="cotiza.html" class="boton hover:bg-ince-limahover">Cotizar</a>
+                    <a href="agenda.html" class="boton boton--naranja hover:bg-ince-naranjahover">Agendar cita</a>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="bg-ince-azul p-4 text-center text-white">
+        <nav aria-label="Redes sociales">
+            <ul class="mb-2 flex justify-center gap-4">
+                <li><a href="https://www.facebook.com/pablo.cerrato" target="_blank" rel="noopener noreferrer"
+                        class="font-bold underline"><span aria-hidden="true">📘</span>
+                        Facebook</a></li>
+                <li><a href="https://wa.me/50433514693" target="_blank" rel="noopener noreferrer"
+                        class="font-bold underline"><span aria-hidden="true">💬</span>
+                        WhatsApp</a></li>
+                <li><a href="https://www.tiktok.com/@ingenierocerrato?is_from_webapp=1&sender_device=pc" target="_blank"
+                        rel="noopener noreferrer" class="font-bold underline"><span aria-hidden="true">🎵</span>
+                        TikTok</a></li>
+            </ul>
+        </nav>
+        <p>Developed by @laurelcerrato</p>
+    </footer>
+
+    <script src="comun.js"></script>
+    <script>
+        (() => {
+            const buscador = document.getElementById('buscar');
+            const chips = [...document.querySelectorAll('.chip')];
+            const items = [...document.querySelectorAll('.faq')];
+            const contador = document.getElementById('contador');
+            const vacio = document.getElementById('sin-resultados');
+            let categoria = 'todas';
+
+            const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+            function filtrar() {
+                const q = norm(buscador.value.trim());
+                let visibles = 0;
+                items.forEach(it => {
+                    const ok = (categoria === 'todas' || it.dataset.cat === categoria) && norm(it.textContent).includes(q);
+                    it.hidden = !ok;
+                    if (ok) visibles++;
+                });
+                vacio.hidden = visibles > 0;
+                contador.textContent = `Mostrando ${visibles} de ${items.length} preguntas`;
+            }
+
+            buscador.addEventListener('input', filtrar);
+            chips.forEach(chip => chip.addEventListener('click', () => {
+                categoria = chip.dataset.cat;
+                chips.forEach(c => c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'));
+                filtrar();
+            }));
+
+            filtrar();
+        })();
+    </script>
 </body>
 
 </html>
