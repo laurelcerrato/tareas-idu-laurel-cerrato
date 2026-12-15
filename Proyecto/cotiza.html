@@ -69,112 +69,142 @@
         <!-- Asistente por pasos -->
         <section class="pb-10 lg:col-span-7" aria-labelledby="t-form">
             <h2 id="t-form" class="sr-only">Formulario de cotización</h2>
-            <form id="form" class="tarjeta" novalidate>
-
-                <div class="mb-6">
-                    <div class="ladrillos" aria-hidden="true">
-                        <span class="ladrillo"></span><span class="ladrillo"></span><span class="ladrillo"></span><span
-                            class="ladrillo"></span>
-                    </div>
-                    <p id="paso-texto" class="mt-2 font-bold" aria-live="polite">Paso 1 de 4 · Servicio y producto</p>
-                </div>
-
-                <!-- Paso 1 -->
-                <fieldset id="paso-1" class="paso">
-                    <legend class="titulo-paso" tabindex="-1">¿Qué necesitas?</legend>
-                    <div class="grid gap-3 sm:grid-cols-2">
-                        <label class="opcion">
-                            <input type="radio" name="servicio" value="andamios" class="sr-only">
-                            <span class="opcion__icono" aria-hidden="true">🏗️</span>
-                            <span>Alquiler de andamios<small>Plegables, tubulares, multidireccionales y
-                                    más</small></span>
+            <form action="#" method="post"
+                class="space-y-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 dark:border-slate-800 dark:bg-slate-800/80">
+            
+                <fieldset class="space-y-4">
+                    <legend
+                        class="w-full border-b border-slate-200 pb-2 text-xl font-bold text-ince-azul dark:border-slate-700 dark:text-ince-lima">
+                        1. Servicio y producto
+                    </legend>
+            
+                    <div class="grid gap-4 sm:grid-cols-2">
+                        <label
+                            class="group relative flex cursor-pointer items-start gap-3.5 rounded-xl border border-slate-200 bg-slate-50/70 p-4 transition hover:border-ince-azul hover:bg-white has-[:checked]:border-ince-azul has-[:checked]:bg-ince-azul/5 has-[:checked]:ring-2 has-[:checked]:ring-ince-azul dark:border-slate-700 dark:bg-slate-900/60 dark:hover:border-ince-lima dark:has-[:checked]:border-ince-lima dark:has-[:checked]:bg-ince-lima/10 dark:has-[:checked]:ring-ince-lima">
+                            <input type="radio" name="servicio" value="andamios" required
+                                class="mt-1 h-4 w-4 accent-ince-azul dark:accent-ince-lima">
+                            <span class="text-2xl leading-none" aria-hidden="true">🏗️</span>
+                            <span class="flex flex-col">
+                                <span class="font-bold text-slate-900 dark:text-white">Alquiler de andamios</span>
+                                <span class="mt-1 text-xs text-slate-600 dark:text-slate-400">
+                                    Plegables, prefabricados, multidireccionales, tubulares y de escalera
+                                </span>
+                            </span>
                         </label>
-                        <label class="opcion">
-                            <input type="radio" name="servicio" value="equipos" class="sr-only">
-                            <span class="opcion__icono" aria-hidden="true">🛠️</span>
-                            <span>Renta de equipo de construcción<small>Mezcladora, bailarina, muleta…</small></span>
+            
+                        <label
+                            class="group relative flex cursor-pointer items-start gap-3.5 rounded-xl border border-slate-200 bg-slate-50/70 p-4 transition hover:border-ince-azul hover:bg-white has-[:checked]:border-ince-azul has-[:checked]:bg-ince-azul/5 has-[:checked]:ring-2 has-[:checked]:ring-ince-azul dark:border-slate-700 dark:bg-slate-900/60 dark:hover:border-ince-lima dark:has-[:checked]:border-ince-lima dark:has-[:checked]:bg-ince-lima/10 dark:has-[:checked]:ring-ince-lima">
+                            <input type="radio" name="servicio" value="equipos" required
+                                class="mt-1 h-4 w-4 accent-ince-azul dark:accent-ince-lima">
+                            <span class="text-2xl leading-none" aria-hidden="true">🛠️</span>
+                            <span class="flex flex-col">
+                                <span class="font-bold text-slate-900 dark:text-white">Renta de equipo de construcción</span>
+                                <span class="mt-1 text-xs text-slate-600 dark:text-slate-400">
+                                    Mezcladora, bailarina, escalera y muleta
+                                </span>
+                            </span>
                         </label>
                     </div>
-                    <div id="bloque-productos" hidden>
-                        <p class="mb-2 mt-6 font-bold">Tipo de producto</p>
-                        <div id="productos" class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3"></div>
+            
+                    <div class="pt-1">
+                        <label for="producto" class="mb-1.5 block text-sm font-bold text-slate-700 dark:text-slate-200">
+                            Tipo de producto
+                        </label>
+                        <select id="producto" name="producto" required
+                            class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-xs transition focus:border-ince-azul focus:outline-none focus:ring-2 focus:ring-ince-azul/30 dark:border-slate-600 dark:bg-slate-900 dark:text-white dark:focus:border-ince-lima dark:focus:ring-ince-lima/30">
+                            <option value="">Selecciona un producto</option>
+                            <optgroup label="Andamios">
+                                <option value="plegable">Andamio plegable</option>
+                                <option value="prefabricado">Andamio prefabricado</option>
+                                <option value="multidireccional">Andamio multidireccional</option>
+                                <option value="tubular">Andamio tubular</option>
+                                <option value="escalera-andamio">Andamio tipo escalera</option>
+                            </optgroup>
+                            <optgroup label="Equipo de construcción">
+                                <option value="mezcladora">Mezcladora</option>
+                                <option value="bailarina">Bailarina</option>
+                                <option value="escalera">Escalera</option>
+                                <option value="muleta">Muleta</option>
+                            </optgroup>
+                        </select>
                     </div>
-                    <p id="err-1" class="error" role="alert"></p>
                 </fieldset>
-
-                <!-- Paso 2 -->
-                <fieldset id="paso-2" class="paso" hidden>
-                    <legend class="titulo-paso" tabindex="-1">¿Cuánto y por cuánto tiempo?</legend>
+            
+                <fieldset class="grid gap-5 sm:grid-cols-2">
+                    <legend
+                        class="w-full border-b border-slate-200 pb-2 text-xl font-bold text-ince-azul sm:col-span-2 dark:border-slate-700 dark:text-ince-lima">
+                        2. Cantidad y tiempo
+                    </legend>
+            
+                    <div>
+                        <label for="cantidad" class="mb-1.5 block text-sm font-bold text-slate-700 dark:text-slate-200">
+                            Cantidad de piezas
+                        </label>
+                        <input id="cantidad" name="cantidad" type="number" inputmode="numeric" min="1" max="200" value="1" required
+                            class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-xs transition focus:border-ince-azul focus:outline-none focus:ring-2 focus:ring-ince-azul/30 dark:border-slate-600 dark:bg-slate-900 dark:text-white dark:focus:border-ince-lima dark:focus:ring-ince-lima/30">
+                    </div>
+            
+                    <div>
+                        <label for="tiempo" class="mb-1.5 block text-sm font-bold text-slate-700 dark:text-slate-200">
+                            Tiempo de uso
+                        </label>
+                        <div class="flex gap-2">
+                            <input id="tiempo" name="tiempo" type="number" inputmode="numeric" min="1" max="365" value="1" required
+                                class="w-28 shrink-0 rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-xs transition focus:border-ince-azul focus:outline-none focus:ring-2 focus:ring-ince-azul/30 dark:border-slate-600 dark:bg-slate-900 dark:text-white dark:focus:border-ince-lima dark:focus:ring-ince-lima/30">
+                            <select id="unidad" name="unidad" aria-label="Unidad de tiempo" required
+                                class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-xs transition focus:border-ince-azul focus:outline-none focus:ring-2 focus:ring-ince-azul/30 dark:border-slate-600 dark:bg-slate-900 dark:text-white dark:focus:border-ince-lima dark:focus:ring-ince-lima/30">
+                                <option value="hora">Horas</option>
+                                <option value="dia" selected>Días</option>
+                                <option value="semana">Semanas</option>
+                            </select>
+                        </div>
+                    </div>
+                </fieldset>
+            
+                <fieldset class="space-y-5">
+                    <legend
+                        class="w-full border-b border-slate-200 pb-2 text-xl font-bold text-ince-azul dark:border-slate-700 dark:text-ince-lima">
+                        3. Ubicación y contacto
+                    </legend>
+            
+                    <div>
+                        <label for="ubicacion" class="mb-1.5 block text-sm font-bold text-slate-700 dark:text-slate-200">
+                            Ubicación de la obra
+                        </label>
+                        <input id="ubicacion" name="ubicacion" type="text" autocomplete="street-address"
+                            placeholder="Colonia, barrio o zona" minlength="3" required
+                            class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 shadow-xs transition focus:border-ince-azul focus:outline-none focus:ring-2 focus:ring-ince-azul/30 dark:border-slate-600 dark:bg-slate-900 dark:text-white dark:placeholder:text-slate-500 dark:focus:border-ince-lima dark:focus:ring-ince-lima/30">
+                    </div>
+            
                     <div class="grid gap-5 sm:grid-cols-2">
                         <div>
-                            <label for="cantidad" class="etiqueta">Cantidad de piezas</label>
-                            <div class="contador">
-                                <button type="button" id="menos" aria-label="Disminuir cantidad">−</button>
-                                <input id="cantidad" class="campo" type="number" inputmode="numeric" min="1" max="200"
-                                    value="1">
-                                <button type="button" id="mas" aria-label="Aumentar cantidad">+</button>
-                            </div>
+                            <label for="nombre" class="mb-1.5 block text-sm font-bold text-slate-700 dark:text-slate-200">
+                                Tu nombre
+                            </label>
+                            <input id="nombre" name="nombre" type="text" autocomplete="name" minlength="2" required
+                                class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 shadow-xs transition focus:border-ince-azul focus:outline-none focus:ring-2 focus:ring-ince-azul/30 dark:border-slate-600 dark:bg-slate-900 dark:text-white dark:placeholder:text-slate-500 dark:focus:border-ince-lima dark:focus:ring-ince-lima/30">
                         </div>
+            
                         <div>
-                            <label for="tiempo" class="etiqueta">Tiempo de uso</label>
-                            <div class="flex gap-2">
-                                <input id="tiempo" class="campo max-w-[6.5rem]" type="number" inputmode="numeric"
-                                    min="1" max="365" value="1">
-                                <select id="unidad" class="campo" aria-label="Unidad de tiempo"></select>
-                            </div>
+                            <label for="telefono" class="mb-1.5 block text-sm font-bold text-slate-700 dark:text-slate-200">
+                                Teléfono
+                            </label>
+                            <input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel"
+                                placeholder="8 dígitos" pattern="[0-9]{8}" required
+                                class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 shadow-xs transition focus:border-ince-azul focus:outline-none focus:ring-2 focus:ring-ince-azul/30 dark:border-slate-600 dark:bg-slate-900 dark:text-white dark:placeholder:text-slate-500 dark:focus:border-ince-lima dark:focus:ring-ince-lima/30">
                         </div>
                     </div>
-                    <p class="ayuda mt-3">Puedes ajustar los números en cualquier momento; el estimado se actualiza
-                        solo.</p>
-                    <p id="err-2" class="error" role="alert"></p>
                 </fieldset>
-
-                <!-- Paso 3 -->
-                <fieldset id="paso-3" class="paso" hidden>
-                    <legend class="titulo-paso" tabindex="-1">¿Dónde y con quién hablamos?</legend>
-                    <div class="grid gap-5">
-                        <div>
-                            <label for="ubicacion" class="etiqueta">Ubicación de la obra</label>
-                            <input id="ubicacion" class="campo" type="text" autocomplete="street-address"
-                                placeholder="Colonia, barrio o zona">
-                        </div>
-                        <div class="grid gap-5 sm:grid-cols-2">
-                            <div>
-                                <label for="nombre" class="etiqueta">Tu nombre</label>
-                                <input id="nombre" class="campo" type="text" autocomplete="name">
-                            </div>
-                            <div>
-                                <label for="telefono" class="etiqueta">Teléfono</label>
-                                <input id="telefono" class="campo" type="tel" inputmode="tel" autocomplete="tel"
-                                    placeholder="8 dígitos">
-                            </div>
-                        </div>
-                    </div>
-                    <p id="err-3" class="error" role="alert"></p>
-                </fieldset>
-
-                <!-- Paso 4: resultado -->
-                <div id="paso-4" class="paso" hidden>
-                    <h3 class="titulo-paso" tabindex="-1">Tu cotización está lista</h3>
-                    <p>Costo estimado</p>
-                    <p id="total-final" class="text-5xl font-bold text-ince-azul dark:text-ince-lima">L 0.00</p>
-                    <p id="detalle-final" class="mt-2"></p>
-                    <p class="ayuda mt-2">Es un estimado. INCE confirma la cotización final en 24 a 48 horas hábiles.
-                    </p>
-                    <div class="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                        <a id="btn-wa" href="#" target="_blank" rel="noopener noreferrer"
-                            class="boton hover:bg-ince-limahover"><span aria-hidden="true">💬</span> Seguir por
-                            WhatsApp</a>
-                        <button id="btn-guardar" type="button"
-                            class="boton boton--naranja hover:bg-ince-naranjahover">Guardar solicitud</button>
-                        <button id="btn-nueva" type="button" class="boton-sec">Nueva cotización</button>
-                    </div>
-                    <p id="msg-guardado" class="mt-3 font-bold" role="status"></p>
-                </div>
-
-                <div id="nav-paso" class="mt-6 flex flex-wrap gap-3">
-                    <button id="atras" type="button" class="boton-sec" hidden>Atrás</button>
-                    <button id="siguiente" type="button" class="boton hover:bg-ince-limahover">Siguiente</button>
+            
+                <div class="flex flex-col gap-3 border-t border-slate-200 pt-6 sm:flex-row dark:border-slate-700">
+                    <button type="submit"
+                        class="inline-flex cursor-pointer items-center justify-center rounded-xl bg-ince-lima px-6 py-3 text-sm font-bold text-slate-950 shadow-xs transition hover:bg-ince-limahover focus:outline-none focus:ring-2 focus:ring-ince-azul focus:ring-offset-2 dark:focus:ring-offset-slate-800">
+                        Solicitar cotización
+                    </button>
+                    <button type="reset"
+                        class="inline-flex cursor-pointer items-center justify-center rounded-xl border border-slate-300 bg-transparent px-5 py-3 text-sm font-bold text-slate-700 transition hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-ince-azul focus:ring-offset-2 dark:border-slate-600 dark:text-slate-200 dark:hover:bg-slate-700/60 dark:focus:ring-offset-slate-800">
+                        Limpiar formulario
+                    </button>
                 </div>
             </form>
         </section>
@@ -241,267 +271,30 @@
         <p>Developed by @laurelcerrato</p>
     </footer>
 
-    <script src="comun.js"></script>
+    
     <script>
-        (() => {
-            const $ = s => document.querySelector(s);
+        // Hamburger menu
+            const navbutton = document.querySelector("#ham-btn");
+            const navbar = document.querySelector("#nav-bar");
 
-            // PRECIOS DE EJEMPLO en lempiras por pieza: reemplázalos por las tarifas reales de INCE.
-            const TARIFAS = {
-                andamios: {
-                    titulo: 'Alquiler de andamios',
-                    unidades: ['dia', 'semana'],
-                    productos: {
-                        plegable: { nombre: 'Andamio plegable', dia: 40, semana: 220 },
-                        prefabricado: { nombre: 'Andamio prefabricado', dia: 35, semana: 190 },
-                        multidireccional: { nombre: 'Andamio multidireccional', dia: 55, semana: 300 },
-                        tubular: { nombre: 'Andamio tubular', dia: 30, semana: 165 },
-                        escalera: { nombre: 'Andamio tipo escalera', dia: 25, semana: 140 }
-                    }
-                },
-                equipos: {
-                    titulo: 'Renta de equipo de construcción',
-                    unidades: ['hora', 'dia'],
-                    productos: {
-                        mezcladora: { nombre: 'Mezcladora', hora: 60, dia: 350 },
-                        bailarina: { nombre: 'Bailarina', hora: 90, dia: 500 },
-                        escalera: { nombre: 'Escalera', hora: 15, dia: 80 },
-                        muleta: { nombre: 'Muleta', hora: 5, dia: 25 }
-                    }
-                }
-            };
-            const UNIDADES = { hora: ['hora', 'horas'], dia: ['día', 'días'], semana: ['semana', 'semanas'] };
-            const NOMBRES_PASO = ['Servicio y producto', 'Cantidad y tiempo', 'Ubicación y contacto', 'Resultado'];
-
-            const e = { servicio: '', producto: '', cantidad: 1, tiempo: 1, unidad: '', ubicacion: '', nombre: '', telefono: '' };
-            let paso = 1;
-            let ultima = null;
-
-            const unidadTxt = (u, n) => UNIDADES[u][n === 1 ? 0 : 1];
-
-            function leer() {
-                e.cantidad = parseInt($('#cantidad').value, 10) || 0;
-                e.tiempo = parseInt($('#tiempo').value, 10) || 0;
-                e.unidad = $('#unidad').value;
-                e.ubicacion = $('#ubicacion').value;
-                e.nombre = $('#nombre').value;
-                e.telefono = $('#telefono').value;
-            }
-
-            function calcular() {
-                const g = TARIFAS[e.servicio];
-                const p = g && g.productos[e.producto];
-                if (!p || !e.unidad || !(e.cantidad > 0) || !(e.tiempo > 0)) return null;
-                const unitario = p[e.unidad];
-                return { unitario, total: unitario * e.cantidad * e.tiempo, producto: p.nombre };
-            }
-
-            function actualizar() {
-                const g = TARIFAS[e.servicio];
-                const p = g && g.productos[e.producto];
-                $('#r-servicio').textContent = g ? g.titulo : '—';
-                $('#r-producto').textContent = p ? p.nombre : '—';
-                $('#r-cantidad').textContent = p && e.cantidad > 0 ? String(e.cantidad) : '—';
-                $('#r-tiempo').textContent = p && e.unidad && e.tiempo > 0 ? `${e.tiempo} ${unidadTxt(e.unidad, e.tiempo)}` : '—';
-                $('#r-ubicacion').textContent = e.ubicacion.trim() || '—';
-                const c = calcular();
-                $('#total').textContent = c ? INCE.lps(c.total) : 'L 0.00';
-                $('#nota-total').textContent = c
-                    ? `${e.cantidad} × ${INCE.lps(c.unitario)} × ${e.tiempo} ${unidadTxt(e.unidad, e.tiempo)}`
-                    : 'Completa los pasos para ver el estimado.';
-            }
-
-            function pintarProductos() {
-                const cont = $('#productos');
-                cont.replaceChildren();
-                const g = TARIFAS[e.servicio];
-                $('#bloque-productos').hidden = !g;
-                if (!g) return;
-                Object.entries(g.productos).forEach(([clave, p]) => {
-                    const label = INCE.el('label', 'opcion');
-                    const input = INCE.el('input', 'sr-only');
-                    input.type = 'radio';
-                    input.name = 'producto';
-                    input.value = clave;
-                    input.checked = e.producto === clave;
-                    label.append(input, INCE.el('span', '', p.nombre));
-                    cont.append(label);
-                });
-            }
-
-            function pintarUnidades() {
-                const sel = $('#unidad');
-                sel.replaceChildren();
-                const g = TARIFAS[e.servicio];
-                if (!g) return;
-                g.unidades.forEach(u => {
-                    const o = INCE.el('option', '', UNIDADES[u][1]);
-                    o.value = u;
-                    sel.append(o);
-                });
-                e.unidad = sel.value;
-            }
-
-            function falla(n, msg, campos = []) {
-                $('#err-' + n).textContent = '⚠ ' + msg;
-                campos.forEach(c => c.setAttribute('aria-invalid', 'true'));
-                if (campos[0]) campos[0].focus();
-                return false;
-            }
-            function limpiar(n) {
-                $('#err-' + n).textContent = '';
-                document.querySelectorAll('#paso-' + n + ' [aria-invalid]').forEach(c => c.removeAttribute('aria-invalid'));
-            }
-
-            function validar(n) {
-                limpiar(n);
-                if (n === 1) {
-                    if (!e.servicio) return falla(1, 'Elige si necesitas andamios o equipo de construcción.');
-                    if (!e.producto) return falla(1, 'Elige el tipo de producto.');
-                }
-                if (n === 2) {
-                    if (e.cantidad < 1 || e.cantidad > 200) return falla(2, 'La cantidad debe estar entre 1 y 200 piezas.', [$('#cantidad')]);
-                    if (e.tiempo < 1 || e.tiempo > 365) return falla(2, 'El tiempo debe estar entre 1 y 365.', [$('#tiempo')]);
-                }
-                if (n === 3) {
-                    if (e.ubicacion.trim().length < 3) return falla(3, 'Indica la ubicación de la obra.', [$('#ubicacion')]);
-                    if (e.nombre.trim().length < 2) return falla(3, 'Escribe tu nombre.', [$('#nombre')]);
-                    if (!INCE.telefono(e.telefono)) return falla(3, 'Escribe un teléfono de 8 dígitos.', [$('#telefono')]);
-                }
-                return true;
-            }
-
-            function mostrarPaso(n, enfocar = true) {
-                paso = n;
-                [1, 2, 3, 4].forEach(i => { $('#paso-' + i).hidden = i !== n; });
-                document.querySelectorAll('.ladrillo').forEach((b, i) => {
-                    b.dataset.estado = i + 1 < n ? 'hecho' : (i + 1 === n ? 'actual' : '');
-                });
-                $('#paso-texto').textContent = `Paso ${n} de 4 · ${NOMBRES_PASO[n - 1]}`;
-                $('#atras').hidden = n === 1 || n === 4;
-                $('#nav-paso').hidden = n === 4;
-                $('#siguiente').textContent = n === 3 ? 'Ver mi costo' : 'Siguiente';
-                if (enfocar) {
-                    const t = $('#paso-' + n + ' [tabindex="-1"]');
-                    if (t) t.focus();
-                }
-            }
-
-            const resumenTexto = x => `${x.cantidad} × ${x.producto} durante ${x.tiempo} ${unidadTxt(x.unidad, x.tiempo)} en ${x.ubicacion}`;
-            const mensajeWA = x => `Hola, soy ${x.nombre}. Quiero cotizar: ${resumenTexto(x)}. Costo estimado: ${INCE.lps(x.total)}. Mi teléfono: ${x.telefono}.`;
-
-            function prepararResultado() {
-                const c = calcular();
-                ultima = {
-                    id: Date.now(),
-                    servicio: TARIFAS[e.servicio].titulo,
-                    producto: c.producto,
-                    cantidad: e.cantidad,
-                    tiempo: e.tiempo,
-                    unidad: e.unidad,
-                    ubicacion: e.ubicacion.trim(),
-                    nombre: e.nombre.trim(),
-                    telefono: INCE.telefono(e.telefono),
-                    total: c.total
-                };
-                $('#total-final').textContent = INCE.lps(c.total);
-                $('#detalle-final').textContent = resumenTexto(ultima);
-                $('#btn-wa').href = INCE.whatsapp(mensajeWA(ultima));
-                $('#btn-guardar').disabled = false;
-                $('#msg-guardado').textContent = '';
-            }
-
-            // ---- Historial ----
-            function pintarHistorial() {
-                const lista = INCE.leer('cotizaciones', []);
-                const ul = $('#lista');
-                ul.replaceChildren();
-                $('#vacio').hidden = lista.length > 0;
-                lista.slice().reverse().forEach(c => {
-                    const li = INCE.el('li', 'registro');
-                    li.append(INCE.el('strong', '', `${c.cantidad} × ${c.producto} · ${c.tiempo} ${unidadTxt(c.unidad, c.tiempo)}`));
-                    li.append(INCE.el('p', 'text-2xl font-bold', INCE.lps(c.total)));
-                    li.append(INCE.el('p', '', c.ubicacion));
-                    const fecha = new Date(c.id).toLocaleDateString('es-HN', { day: 'numeric', month: 'short', year: 'numeric' });
-                    li.append(INCE.el('p', 'ayuda', `Guardada el ${fecha} · Pendiente de confirmar con INCE`));
-                    const acciones = INCE.el('div', 'mt-1 flex flex-wrap gap-2');
-                    const wa = INCE.el('a', 'boton-sec', 'WhatsApp');
-                    wa.href = INCE.whatsapp(mensajeWA(c));
-                    wa.target = '_blank';
-                    wa.rel = 'noopener noreferrer';
-                    const del = INCE.el('button', 'boton-sec', 'Eliminar');
-                    del.type = 'button';
-                    del.setAttribute('aria-label', `Eliminar cotización de ${c.producto}`);
-                    del.addEventListener('click', () => {
-                        INCE.guardar('cotizaciones', INCE.leer('cotizaciones', []).filter(x => x.id !== c.id));
-                        pintarHistorial();
-                    });
-                    acciones.append(wa, del);
-                    li.append(acciones);
-                    ul.append(li);
-                });
-            }
-
-            // ---- Eventos ----
-            const form = $('#form');
-
-            form.addEventListener('change', ev => {
-                if (ev.target.name === 'servicio') {
-                    e.servicio = ev.target.value;
-                    e.producto = '';
-                    pintarProductos();
-                    pintarUnidades();
-                } else if (ev.target.name === 'producto') {
-                    e.producto = ev.target.value;
-                }
-                leer();
-                actualizar();
-            });
-            form.addEventListener('input', () => { leer(); actualizar(); });
-            form.addEventListener('submit', ev => { ev.preventDefault(); if (paso < 4) $('#siguiente').click(); });
-
-            $('#siguiente').addEventListener('click', () => {
-                leer();
-                if (!validar(paso)) return;
-                if (paso === 3) prepararResultado();
-                mostrarPaso(paso + 1);
-            });
-            $('#atras').addEventListener('click', () => { if (paso > 1) mostrarPaso(paso - 1); });
-
-            const ajustar = d => {
-                const i = $('#cantidad');
-                i.value = Math.max(1, Math.min(200, (parseInt(i.value, 10) || 0) + d));
-                i.dispatchEvent(new Event('input', { bubbles: true }));
-            };
-            $('#mas').addEventListener('click', () => ajustar(1));
-            $('#menos').addEventListener('click', () => ajustar(-1));
-
-            $('#btn-guardar').addEventListener('click', () => {
-                if (!ultima) return;
-                const l = INCE.leer('cotizaciones', []);
-                l.push(ultima);
-                const ok = INCE.guardar('cotizaciones', l);
-                $('#msg-guardado').textContent = ok
-                    ? 'Solicitud guardada en este dispositivo. La puedes ver abajo, en «Tus solicitudes».'
-                    : 'No pudimos guardar en este navegador. Envía tu solicitud por WhatsApp.';
-                $('#btn-guardar').disabled = ok;
-                pintarHistorial();
+            navbutton.addEventListener("click", () => {
+                navbutton.classList.toggle("show");
+                navbar.classList.toggle("show");
+                const abierto = navbar.classList.contains("show");
+                navbutton.setAttribute("aria-expanded", abierto);
+                navbutton.setAttribute("aria-label", abierto ? "Cerrar menú de navegación" : "Abrir menú de navegación");
             });
 
-            $('#btn-nueva').addEventListener('click', () => {
-                Object.assign(e, { servicio: '', producto: '', cantidad: 1, tiempo: 1, unidad: '', ubicacion: '', nombre: '', telefono: '' });
-                form.reset();
-                pintarProductos();
-                pintarUnidades();
-                actualizar();
-                mostrarPaso(1);
+            // Dark mode
+            const temaBtn = document.getElementById('tema-btn');
+            temaBtn.setAttribute('aria-pressed', document.documentElement.classList.contains('dark'));
+            temaBtn.addEventListener('click', () => {
+                const oscuro = document.documentElement.classList.toggle('dark');
+                temaBtn.setAttribute('aria-pressed', oscuro);
+                localStorage.setItem('tema', oscuro ? 'oscuro' : 'claro');
             });
-
-            mostrarPaso(1, false);
-            actualizar();
-            pintarHistorial();
-        })();
     </script>
+    <script src="app.js"></script>
 </body>
 
 </html>

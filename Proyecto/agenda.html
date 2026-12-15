@@ -1,18 +1,71 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agenda una cita INCE</title>
+    <title>INCE | Ingeniería Cerrato | Construyendo confianza</title>
+    <link rel="icon" href="multimedia/imagenes/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Barlow+Condensed:wght@700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/output.css">
+    <script>
+        if (localStorage.getItem('tema') === 'oscuro') document.documentElement.classList.add('dark');
+    </script>
 </head>
 
-<body>
-    <main>
+<body class="font-cuerpo bg-slate-100 text-slate-900 dark:bg-slate-900 dark:text-slate-100">
+    <a href="#contenido"
+        class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-white focus:p-3 focus:font-bold focus:text-ince-azul">
+        Saltar al contenido
+    </a>
+    <header class="bg-ince-azul text-white">
+        <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 p-4 lg:max-w-7xl lg:px-8">
+
+            <a href="inicio.html" class="flex items-center gap-2">
+                <img src="multimedia/imagenes/logo-darkmode.svg" alt="Logo de INCE" class="h-10">
+                <span class="text-sm font-bold sm:text-base">Ingeniería Cerrato S. de R.L.</span>
+            </a>
+
+            <!-- Buttons together, on the right of the logo row -->
+            <div class="flex items-center gap-2 md:order-3">
+                <button id="tema-btn" type="button" aria-label="Cambiar entre modo claro y oscuro" aria-pressed="false"
+                    class="rounded-full bg-white/20 p-2 text-xl leading-none hover:bg-white/30 focus:outline-none focus:ring-2 focus:ring-ince-lima">
+                    <span class="dark:hidden" aria-hidden="true">🌙</span>
+                    <span class="hidden dark:inline" aria-hidden="true">☀️</span>
+                </button>
+
+                <button id="ham-btn" type="button" class="hamburger" aria-label="Abrir menú de navegación"
+                    aria-expanded="false" aria-controls="nav-bar"></button>
+            </div>
+
+            <!-- Menu: below on mobile, between logo and buttons on desktop -->
+            <nav id="nav-bar" class="navigation order-3 md:order-2" aria-label="Principal">
+                <ul class="flex flex-col gap-4 md:flex-row md:gap-6 text-center ">
+                    <li><a href="#nosotros" class="hover:font-bold ">Nosotros</a></li>
+                    <li><a href="#servicios" class="hover:font-bold">Servicios</a></li>
+                    <li><a href="cotiza.html" class="hover:font-bold">Cotiza</a></li>
+                    <li><a href="agenda.html" class="hover:font-bold">Agenda</a></li>
+                    <li><a href="preguntas.html" class="hover:font-bold">Preguntas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN: en lg se convierte en un grid de 12 columnas -->
+    <main id="contenido" class="mx-auto px-4 ">
+
+        <h1 class="mb-4 mt-4 text-center text-3xl font-bold text-ince-azul dark:text-ince-naranja">Agenda tu cita</h1>
+
+       
+
         <section id="contacto" class="seccion py-10">
             <div class="mx-auto max-w-3xl px-6">
                 <h2 class="mb-4 text-2xl font-bold text-ince-azul dark:text-ince-naranja">Contacto</h2>
+                 <p>Mandanos tu informacion, y nos pondremos en contacto contigo a la brevedad.</p>
                 <form class="grid gap-4">
                     <div>
                         <label for="nombre" class="mb-1 block font-bold">Nombre</label>
@@ -35,14 +88,56 @@
                 <ul class="mt-2 flex gap-4">
                     <li><a href="https://www.facebook.com/INCECONSTRUCCIONES"
                             class="font-bold text-ince-azul underline dark:text-white">Facebook</a></li>
-                    <li><a href="https://api.whatsapp.com/send?phone=3362550705&fbclid=IwY2xjawWNWe5leHRuA2FlbQIxMABwZG9mBXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR_R7z6TunkNDZwIH5BYO1CzxKYTuFkPNuihmPh5Id-3-gAEehzqNB2rxC6yhw_aem_doaavgkgo5_Z_9Fa-KzHGg" class="font-bold text-ince-azul underline dark:text-white">WhatsApp</a></li>
-                    <li><a href="https://www.tiktok.com/@ingenierocerrato" class="font-bold text-ince-azul underline dark:text-white">TikTok</a>
+                    <li><a href="https://api.whatsapp.com/send?phone=3362550705&fbclid=IwY2xjawWNWe5leHRuA2FlbQIxMABwZG9mBXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR_R7z6TunkNDZwIH5BYO1CzxKYTuFkPNuihmPh5Id-3-gAEehzqNB2rxC6yhw_aem_doaavgkgo5_Z_9Fa-KzHGg"
+                            class="font-bold text-ince-azul underline dark:text-white">WhatsApp</a></li>
+                    <li><a href="https://www.tiktok.com/@ingenierocerrato"
+                            class="font-bold text-ince-azul underline dark:text-white">TikTok</a>
                     </li>
                 </ul>
             </div>
         </section>
     </main>
 
+    <footer class="bg-ince-azul p-4 text-center text-white">
+        <nav aria-label="Redes sociales">
+            <ul class="mb-2 flex justify-center gap-4">
+                <li><a href="https://www.facebook.com/pablo.cerrato" target="_blank" rel="noopener noreferrer"
+                        class="font-bold underline"><span aria-hidden="true">📘</span>
+                        Facebook</a></li>
+                <li><a href="https://wa.me/50433514693" target="_blank" rel="noopener noreferrer"
+                        class="font-bold underline"><span aria-hidden="true">💬</span>
+                        WhatsApp</a></li>
+                <li><a href="https://www.tiktok.com/@ingenierocerrato?is_from_webapp=1&sender_device=pc" target="_blank"
+                        rel="noopener noreferrer" class="font-bold underline"><span aria-hidden="true">🎵</span>
+                        TikTok</a></li>
+            </ul>
+        </nav>
+        <p>Developed by @laurelcerrato</p>
+    </footer>
+
+    <script>
+        // Hamburger menu
+        const navbutton = document.querySelector("#ham-btn");
+        const navbar = document.querySelector("#nav-bar");
+
+        navbutton.addEventListener("click", () => {
+            navbutton.classList.toggle("show");
+            navbar.classList.toggle("show");
+            const abierto = navbar.classList.contains("show");
+            navbutton.setAttribute("aria-expanded", abierto);
+            navbutton.setAttribute("aria-label", abierto ? "Cerrar menú de navegación" : "Abrir menú de navegación");
+        });
+
+        // Dark mode
+        const temaBtn = document.getElementById('tema-btn');
+        temaBtn.setAttribute('aria-pressed', document.documentElement.classList.contains('dark'));
+        temaBtn.addEventListener('click', () => {
+            const oscuro = document.documentElement.classList.toggle('dark');
+            temaBtn.setAttribute('aria-pressed', oscuro);
+            localStorage.setItem('tema', oscuro ? 'oscuro' : 'claro');
+        });
+    </script>
+    <script src="app.js"></script>
 </body>
 
 </html>

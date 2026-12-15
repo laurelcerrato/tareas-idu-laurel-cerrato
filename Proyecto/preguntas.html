@@ -69,16 +69,16 @@
         <section class="pb-12 lg:col-span-8" aria-labelledby="t-lista">
             <h2 id="t-lista" class="sr-only">Lista de preguntas</h2>
 
-            <label for="buscar" class="etiqueta">Buscar una pregunta</label>
-            <input id="buscar" class="campo" type="search" placeholder="Por ejemplo: costo, cita, andamios"
+            <label for="buscar" class="etiqueta ">Buscar una pregunta</label>
+            <input id="buscar" class="campo border-collapse rounded bg-slate-100/50 p-2 focus:outline-none focus:ring-2 focus:ring-ince-lima dark:bg-white/10" type="search" placeholder="Por ejemplo: costo, cita, andamios"
                 autocomplete="off">
 
-            <div class="mt-4 flex flex-wrap gap-2" role="group" aria-label="Filtrar por tema">
-                <button type="button" class="chip" data-cat="todas" aria-pressed="true">Todas</button>
-                <button type="button" class="chip" data-cat="cotizaciones" aria-pressed="false">Cotizaciones</button>
-                <button type="button" class="chip" data-cat="citas" aria-pressed="false">Citas</button>
-                <button type="button" class="chip" data-cat="andamios" aria-pressed="false">Andamios</button>
-                <button type="button" class="chip" data-cat="general" aria-pressed="false">General</button>
+            <div class="mt-4 flex flex-wrap gap-4" role="group" aria-label="Filtrar por tema">
+                <button type="button" class="chip hover:font-bold" data-cat="todas" aria-pressed="true">Todas</button>
+                <button type="button" class="chip hover:font-bold" data-cat="cotizaciones" aria-pressed="false">Cotizaciones</button>
+                <button type="button" class="chip hover:font-bold" data-cat="citas" aria-pressed="false">Citas</button>
+                <button type="button" class="chip hover:font-bold" data-cat="andamios" aria-pressed="false">Andamios</button>
+                <button type="button" class="chip hover:font-bold" data-cat="general" aria-pressed="false">General</button>
             </div>
 
             <p id="contador" class="ayuda mb-4 mt-4" role="status"></p>
@@ -252,7 +252,28 @@
 
             filtrar();
         })();
+        // Hamburger menu
+            const navbutton = document.querySelector("#ham-btn");
+            const navbar = document.querySelector("#nav-bar");
+
+            navbutton.addEventListener("click", () => {
+                navbutton.classList.toggle("show");
+                navbar.classList.toggle("show");
+                const abierto = navbar.classList.contains("show");
+                navbutton.setAttribute("aria-expanded", abierto);
+                navbutton.setAttribute("aria-label", abierto ? "Cerrar menú de navegación" : "Abrir menú de navegación");
+            });
+
+            // Dark mode
+            const temaBtn = document.getElementById('tema-btn');
+            temaBtn.setAttribute('aria-pressed', document.documentElement.classList.contains('dark'));
+            temaBtn.addEventListener('click', () => {
+                const oscuro = document.documentElement.classList.toggle('dark');
+                temaBtn.setAttribute('aria-pressed', oscuro);
+                localStorage.setItem('tema', oscuro ? 'oscuro' : 'claro');
+            });
     </script>
+    <script src="app.js"></script>
 </body>
 
 </html>
