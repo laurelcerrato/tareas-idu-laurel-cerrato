@@ -11,6 +11,57 @@
     }
 }
 @layer components {
+    .franja {
+            @apply mx-auto h-2 w-32 rounded-full bg-gradient-to-r from-ince-azul via-ince-lima to-ince-naranja lg:mx-0;
+        }
+    
+        .etiqueta {
+            @apply mb-1.5 block text-sm font-bold text-slate-700 dark:text-slate-200;
+        }
+    
+        .campo {
+            @apply w-full rounded-xl border border-slate-500 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-500 dark:border-slate-400 dark:bg-slate-900 dark:text-white dark:placeholder:text-slate-400;
+        }
+    
+        .ayuda {
+            @apply text-sm text-slate-600 dark:text-slate-300;
+        }
+    
+        .chip {
+            @apply rounded-full border border-ince-azul bg-white px-4 py-2 text-sm font-bold text-ince-azul focus:outline-none focus:ring-2 focus:ring-ince-azul focus:ring-offset-2 dark:border-ince-lima dark:bg-slate-800 dark:text-ince-lima dark:focus:ring-ince-lima dark:focus:ring-offset-slate-900;
+        }
+    
+        .chip[aria-pressed="true"] {
+            @apply bg-ince-azul text-white dark:bg-ince-lima dark:text-slate-900;
+        }
+    
+        .faq summary {
+            @apply cursor-pointer font-bold text-ince-azul dark:text-ince-lima;
+        }
+    
+        .faq__resp {
+            @apply mt-3 leading-relaxed;
+        }
+    
+        .faq__resp a {
+            @apply font-bold text-ince-azul underline dark:text-ince-lima;
+        }
+    
+        .fila {
+            @apply flex justify-between gap-4 border-b border-slate-200 py-2 dark:border-slate-600;
+        }
+    
+        .fila dt {
+            @apply font-bold;
+        }
+    
+        .fila dd {
+            @apply text-right;
+        }
+    
+        .total {
+            @apply mt-4 rounded-xl bg-ince-azul p-4 text-white;
+        }
     .seccion {
             @apply mx-auto my-8 max-w-5xl rounded-xl;
         }

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>INCE | Ingeniería Cerrato | Construyendo confianza</title>
+    <title>Agenda tu cita | INCE | Ingeniería Cerrato</title>
     <link rel="icon" href="multimedia/imagenes/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,10 +45,10 @@
             <!-- Menu: below on mobile, between logo and buttons on desktop -->
             <nav id="nav-bar" class="navigation order-3 md:order-2" aria-label="Principal">
                 <ul class="flex flex-col gap-4 md:flex-row md:gap-6 text-center ">
-                    <li><a href="#nosotros" class="hover:font-bold ">Nosotros</a></li>
-                    <li><a href="#servicios" class="hover:font-bold">Servicios</a></li>
+                    <li><a href="inicio.html#nosotros" class="hover:font-bold ">Nosotros</a></li>
+                    <li><a href="inicio.html#servicios" class="hover:font-bold">Servicios</a></li>
                     <li><a href="cotiza.html" class="hover:font-bold">Cotiza</a></li>
-                    <li><a href="agenda.html" class="hover:font-bold">Agenda</a></li>
+                    <li><a href="agenda.html" class="hover:font-bold" aria-current="page">Agenda</a></li>
                     <li><a href="preguntas.html" class="hover:font-bold">Preguntas</a></li>
                 </ul>
             </nav>
@@ -69,12 +69,12 @@
                 <form class="grid gap-4">
                     <div>
                         <label for="nombre" class="mb-1 block font-bold">Nombre</label>
-                        <input id="nombre" type="text" required
+                        <input id="nombre" type="text" required name="nombre" autocomplete="name"
                             class="w-full rounded border border-slate-500 bg-white p-2 text-slate-900 focus:ring-2 focus:ring-ince-azul">
                     </div>
                     <div>
                         <label for="correo" class="mb-1 block font-bold">Correo electrónico</label>
-                        <input id="correo" type="email" required
+                        <input id="correo" type="email" required name="correo" autocomplete="email"
                             class="w-full rounded border border-slate-500 bg-white p-2 text-slate-900 focus:ring-2 focus:ring-ince-azul">
                     </div>
                     <div>
@@ -137,7 +137,6 @@
             localStorage.setItem('tema', oscuro ? 'oscuro' : 'claro');
         });
     </script>
-    <script src="app.js"></script>
 </body>
 
 </html>
